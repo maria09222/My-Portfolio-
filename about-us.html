@@ -1,0 +1,1069 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<link rel="icon" href="img/favicon.png" type="image/png">
+	<title>About</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+		integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+		integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+	<style>
+		@import url("https://fonts.googleapis.com/css?family=Poppins:700|Roboto:400,500,500i");
+
+		body {
+			line-height: 24px;
+			font-size: 14px;
+			font-family: "Roboto", sans-serif;
+			font-weight: 500;
+			color: #777777;
+		}
+
+		html,
+		body {
+			height: 100%;
+		}
+
+		h1,
+		h2,
+		h3,
+		h4,
+		h5,
+		h6 {
+			font-family: "Poppins", sans-serif;
+			font-weight: 700;
+		}
+
+		.list {
+			list-style: none;
+			margin: 0px;
+			padding: 0px;
+		}
+
+		a {
+			text-decoration: none;
+			transition: all 0.3s ease-in-out;
+		}
+
+		a:hover,
+		a:focus {
+			text-decoration: none;
+			outline: none;
+		}
+
+		button:focus {
+			outline: none;
+			box-shadow: none;
+		}
+
+		.section_gap {
+			padding: 120px 0;
+		}
+
+		@media (max-width: 991px) {
+			.section_gap {
+				padding: 80px 0;
+			}
+		}
+
+		.section_gap_top {
+			padding-top: 120px;
+		}
+
+		@media (max-width: 991px) {
+			.section_gap_top {
+				padding-top: 80px;
+			}
+		}
+
+		.section_gap_bottom {
+			padding-bottom: 120px;
+		}
+
+		@media (max-width: 991px) {
+			.section_gap_bottom {
+				padding-bottom: 80px;
+			}
+		}
+
+		.gray-bg {
+			background: #f9f9ff;
+		}
+
+		.main-title {
+			text-align: center;
+			margin-bottom: 75px;
+		}
+
+		@media (max-width: 767px) {
+			.main-title {
+				margin-bottom: 40px;
+			}
+		}
+
+		.main-title h1 {
+			font-family: "Poppins", sans-serif;
+			font-size: 48px;
+			color: #222222;
+			font-weight: 700;
+			margin-bottom: 20px;
+			padding-bottom: 15px;
+			text-transform: capitalize;
+			position: relative;
+		}
+
+		@media (max-width: 767px) {
+			.main-title h1 {
+				font-size: 36px;
+				padding-bottom: 0px !important;
+			}
+		}
+
+		.main-title h1:before {
+			position: absolute;
+			left: 50%;
+			bottom: 0;
+			height: 2px;
+			width: 100px;
+			content: "";
+			background: #e45447;
+			margin-left: -50px;
+		}
+
+		@media (max-width: 767px) {
+			.main-title h1:before {
+				display: none;
+			}
+		}
+
+		.main-title h1:after {
+			position: absolute;
+			left: 50%;
+			bottom: -4px;
+			height: 10px;
+			width: 10px;
+			content: "";
+			background: #e45447;
+			margin-left: -5px;
+			border-radius: 50%;
+		}
+
+		@media (max-width: 767px) {
+			.main-title h1:after {
+				display: none;
+			}
+		}
+
+		.main-title p {
+			font-size: 15px;
+			font-family: "Roboto", sans-serif;
+			line-height: 26px;
+			color: #777777;
+			margin-bottom: 0px;
+			margin: auto;
+		}
+
+		.primary-btn {
+			display: inline-block;
+			color: #000;
+			font-family: "Roboto", sans-serif;
+			font-size: 15px;
+			font-weight: 500;
+			line-height: 46px;
+			padding: 0 40px;
+			outline: none !important;
+			text-align: center;
+			text-transform: capitalize;
+			border: 2px solid #90acd1;
+			border-radius: 50px;
+			cursor: pointer;
+			-webkit-transition: all 0.4s ease 0s;
+			-moz-transition: all 0.4s ease 0s;
+			-o-transition: all 0.4s ease 0s;
+			transition: all 0.4s ease 0s;
+		}
+
+		.primary-btn:hover {
+			background: #e45447;
+			color: #fff;
+			border: 2px solid transparent;
+		}
+
+		.header_area {
+			position: absolute;
+			width: 100%;
+			top: 0;
+			left: 0;
+			z-index: 9999;
+			background: transparent;
+		}
+
+		.header_area .navbar-brand {
+			margin-right: 30px;
+		}
+
+		.header_area .menu_nav {
+			width: 100%;
+		}
+
+		.header_area .navbar {
+			background: transparent;
+			padding: 0px;
+			border: 0px;
+			border-radius: 0px;
+			width: 100%;
+		}
+
+		.header_area .navbar .nav .nav-item {
+			margin-right: 45px;
+		}
+
+		.header_area .navbar .nav .nav-item .nav-link {
+			font: 500 12px/100px "Roboto", sans-serif;
+			text-transform: capitalize;
+			color: #000;
+			padding: 0px;
+			display: inline-block;
+			font-size: 16px;
+		}
+
+		.header_area .navbar .nav .nav-item .nav-link:after {
+			display: none;
+		}
+
+		.header_area .navbar .nav .nav-item:hover .nav-link,
+		.header_area .navbar .nav .nav-item.active .nav-link {
+			color: #ffffff;
+		}
+
+		.header_area .navbar .nav .nav-item.submenu {
+			position: relative;
+		}
+
+		.header_area .navbar .nav .nav-item.submenu ul {
+			border: none;
+			padding: 0px;
+			border-radius: 0px;
+			box-shadow: none;
+			margin: 0px;
+			background: #000000;
+		}
+
+		@media (min-width: 992px) {
+			.header_area .navbar .nav .nav-item.submenu ul {
+				position: absolute;
+				top: 120%;
+				left: 0px;
+				min-width: 200px;
+				text-align: left;
+				opacity: 0;
+				transition: all 300ms ease-in;
+				visibility: hidden;
+				display: block;
+				border: none;
+				padding: 0px;
+				border-radius: 0px;
+				box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.4);
+			}
+		}
+
+		.header_area .navbar .nav .nav-item.submenu ul:before {
+			content: "";
+			width: 0;
+			height: 0;
+			border-style: solid;
+			border-width: 10px 10px 0 10px;
+			border-color: #eeeeee transparent transparent transparent;
+			position: absolute;
+			right: 24px;
+			top: 45px;
+			z-index: 3;
+			opacity: 0;
+			transition: all 400ms linear;
+		}
+
+		.header_area .navbar .nav .nav-item.submenu ul .nav-item {
+			display: block;
+			float: none;
+			margin-right: 0px;
+			border-bottom: 1px solid #ededed;
+			margin-left: 0px;
+			transition: all 0.4s linear;
+		}
+
+		.header_area .navbar .nav .nav-item.submenu ul .nav-item .nav-link {
+			line-height: 45px;
+			color: #222222;
+			padding: 0px 30px;
+			transition: all 150ms linear;
+			display: block;
+			margin-right: 0px;
+		}
+
+		.header_area .navbar .nav .nav-item.submenu ul .nav-item:last-child {
+			border-bottom: none;
+		}
+
+		.header_area .navbar .nav .nav-item.submenu ul .nav-item:hover .nav-link {
+			background: #e45447;
+			color: #fff;
+		}
+
+		@media (min-width: 992px) {
+			.header_area .navbar .nav .nav-item.submenu:hover ul {
+				visibility: visible;
+				opacity: 1;
+				top: 100%;
+			}
+		}
+
+		.header_area .navbar .nav .nav-item.submenu:hover ul .nav-item {
+			margin-top: 0px;
+		}
+
+		.header_area .navbar .nav .nav-item:last-child {
+			margin-right: 0px;
+		}
+
+		.header_area.navbar_fixed .main_menu {
+			position: fixed;
+			width: 100%;
+			top: -70px;
+			left: 0;
+			right: 0;
+			background: #000000;
+			transform: translateY(70px);
+			transition: transform 500ms ease, background 500ms ease;
+			-webkit-transition: transform 500ms ease, background 500ms ease;
+			box-shadow: 0px 3px 16px 0px rgba(0, 0, 0, 0.1);
+		}
+
+		.header_area.navbar_fixed .main_menu .navbar .nav .nav-item .nav-link {
+			line-height: 70px;
+		}
+
+		@media (min-width: 992px) {
+			.header_area.white_menu .navbar .navbar-brand img {
+				display: none;
+			}
+
+			.header_area.white_menu .navbar .navbar-brand img+img {
+				display: inline-block;
+			}
+		}
+
+		@media (max-width: 991px) {
+			.header_area.white_menu .navbar .navbar-brand img {
+				display: inline-block;
+			}
+
+			.header_area.white_menu .navbar .navbar-brand img+img {
+				display: none;
+			}
+		}
+
+		.header_area.white_menu .navbar .nav .nav-item .nav-link {
+			color: #fff;
+		}
+
+		.header_area.white_menu.navbar_fixed .main_menu .navbar .navbar-brand img {
+			display: inline-block;
+		}
+
+		.header_area.white_menu.navbar_fixed .main_menu .navbar .navbar-brand img+img {
+			display: none;
+		}
+
+		.header_area.white_menu.navbar_fixed .main_menu .navbar .nav .nav-item .nav-link {
+			line-height: 70px;
+			color: #222222;
+		}
+
+		.banner-content {
+			text-align: left;
+		}
+
+		@media (max-width: 1680px) {
+			.banner-content {
+				text-align: center;
+			}
+		}
+
+		@media (max-width: 680px) {
+			.banner-content {
+				padding: 48px 20px;
+				background: #fff;
+				margin: 0 15px;
+			}
+		}
+
+		.banner-content .primary-btn {
+			background: #e45447;
+			border: 2px solid transparent;
+			color: #fff;
+		}
+
+		.banner-content .primary-btn:hover {
+			background: transparent;
+			border-color: #e45447;
+			color: #000;
+		}
+
+		.banner-content h1 {
+			color: #000;
+			font-size: 60px;
+			font-weight: 700;
+			margin-bottom: 20px;
+		}
+
+		@media (max-width: 991px) {
+			.banner-content h1 {
+				font-size: 40px;
+			}
+		}
+
+		.banner-content h3 {
+			font-size: 30px;
+			font-family: "Roboto", sans-serif;
+			font-weight: 400;
+			color: #000;
+			margin-bottom: 30px;
+		}
+
+		@media (max-width: 991px) {
+			.banner-content h3 {
+				font-size: 20px;
+			}
+		}
+
+		.banner_area {
+			position: relative;
+			z-index: 1;
+			min-height: 400px;
+		}
+
+		.banner_area .banner_inner {
+			position: relative;
+			overflow: hidden;
+			width: 100%;
+			min-height: 400px;
+			background-image: url(../img/common-banner.jpg);
+			background-size: cover;
+			z-index: 1;
+		}
+
+		.banner_area .banner_inner .banner_content h1 {
+			color: #000;
+			font-size: 60px;
+			margin-bottom: 20px;
+			text-transform: capitalize;
+			font-weight: 700;
+		}
+
+		.banner_area .banner_inner .banner_content .page_link {
+			display: inline-block;
+			border: 2px solid #000;
+			border-radius: 50px;
+			padding: 0px 20px;
+			line-height: 46px;
+		}
+
+		.banner_area .banner_inner .banner_content .page_link a {
+			font-size: 14px;
+			color: #000;
+			font-family: "Roboto", sans-serif;
+			margin-right: 14px;
+			position: relative;
+		}
+
+		.banner_area .banner_inner .banner_content .page_link a:before {
+			position: absolute;
+			content: "";
+			height: 200%;
+			width: 1px;
+			right: -10px;
+			top: 54%;
+			background: #000;
+			-webkit-transform: translateY(-50%);
+			-moz-transform: translateY(-50%);
+			-ms-transform: translateY(-50%);
+			-o-transform: translateY(-50%);
+			transform: translateY(-50%);
+		}
+
+		.banner_area .banner_inner .banner_content .page_link a:last-child {
+			margin-right: 0px;
+		}
+
+		.banner_area .banner_inner .banner_content .page_link a:last-child:before {
+			display: none;
+		}
+
+
+		b,
+		sup,
+		sub,
+		u,
+		del {
+			color: #f8b600;
+		}
+
+		h1 {
+			font-size: 36px;
+		}
+
+		h2 {
+			font-size: 30px;
+		}
+
+		h3 {
+			font-size: 24px;
+		}
+
+		h4 {
+			font-size: 18px;
+		}
+
+		h5 {
+			font-size: 16px;
+		}
+
+		h6 {
+			font-size: 14px;
+		}
+
+		.typography h1,
+		.typography h2,
+		.typography h3,
+		.typography h4,
+		.typography h5,
+		.typography h6 {
+			color: #777777;
+		}
+
+		.about-area .main-title {
+			margin-bottom: 30px;
+		}
+
+		.about-area .main-title h1 {
+			padding-bottom: 20px;
+			margin-bottom: 30px;
+		}
+
+		.about-area .main-title h1:before {
+			left: 10%;
+		}
+
+		@media (max-width: 1200px) {
+			.about-area .main-title h1:before {
+				left: 12%;
+			}
+		}
+
+		@media (max-width: 991px) {
+			.about-area .main-title h1:before {
+				left: 8%;
+			}
+		}
+
+		@media (max-width: 767px) {
+			.about-area .main-title h1:before {
+				left: 10%;
+			}
+		}
+
+		.about-area .main-title h1:after {
+			left: 5px;
+		}
+
+		@media (max-width: 1024px) {
+			.about-area .main-title {
+				padding-bottom: 0px;
+			}
+		}
+
+		@media (max-width: 991px) {
+			.about-area .about-left {
+				display: none;
+			}
+		}
+
+		.about-area .primary-btn {
+			margin-top: 40px;
+		}
+
+		.testimonial_area {
+			background: url(../img/testi-bg.jpg) no-repeat center;
+		}
+
+		@media (max-width: 991px) {
+			.testimonial_area {
+				background-image: none;
+			}
+
+			.testimonial_area .testimonial-img {
+				display: none;
+			}
+		}
+
+		.testimonial_area .testimonial_logos {
+			background: #fff;
+			padding: 80px 50px;
+			box-shadow: 0px 20px 50px rgba(153, 153, 153, 0.2);
+		}
+
+		.testimonial_area .testimonial_logos img {
+			cursor: pointer;
+		}
+
+		.testimonial_area .testimonial_logos .top_logos img:last-child {
+			float: right;
+		}
+
+		.testimonial_area .testimonial_logos .mid_logo {
+			margin: 85px 0;
+			text-align: center;
+		}
+
+		.testimonial_area .testimonial_logos .bottom_logos img:last-child {
+			float: right;
+		}
+
+		@media (max-width: 991px) {
+			.testimonial_area .testimonial_logos {
+				display: none;
+			}
+		}
+
+		@media (max-width: 991px) {
+			.single_testimonial {
+				text-align: center;
+			}
+		}
+
+		.single_testimonial .testimonial_head {
+			text-align: left;
+		}
+
+		@media (max-width: 991px) {
+			.single_testimonial .testimonial_head {
+				text-align: center;
+			}
+		}
+
+		.single_testimonial .testimonial_head img {
+			margin-bottom: 30px;
+			width: auto;
+		}
+
+		@media (max-width: 991px) {
+			.single_testimonial .testimonial_head img {
+				margin: 0 auto 30px;
+			}
+		}
+
+		.single_testimonial .testimonial_head h4 {
+			margin-bottom: 10px;
+			color: #000;
+			font-size: 21px;
+		}
+
+		.single_testimonial .testimonial_head .review i.fa {
+			color: #ffc000;
+		}
+
+		.single_testimonial .testimonial_content {
+			margin-top: 30px;
+		}
+
+		.single_testimonial .testimonial_content p {
+			font-size: 24px;
+			font-weight: 400;
+			font-style: italic;
+			margin-bottom: 40px;
+			line-height: 36px;
+			padding-right: 35px;
+		}
+
+		@media (max-width: 767px) {
+			.single_testimonial .testimonial_content p {
+				font-size: 18px;
+			}
+		}
+
+		@media (max-width: 991px) {
+			.navbar-toggler {
+				border: none;
+				border-radius: 0px;
+				padding: 0px;
+				cursor: pointer;
+				margin-top: 27px;
+				margin-bottom: 23px;
+			}
+
+			.header_area .navbar {
+				background: #e45447;
+			}
+
+			.navbar-toggler[aria-expanded="false"] span:nth-child(2) {
+				opacity: 1;
+			}
+
+			.navbar-toggler[aria-expanded="true"] span:nth-child(2) {
+				opacity: 0;
+			}
+
+			.navbar-toggler[aria-expanded="true"] span:first-child {
+				transform: rotate(-45deg);
+				position: relative;
+				top: 7.5px;
+			}
+
+			.navbar-toggler[aria-expanded="true"] span:last-child {
+				transform: rotate(45deg);
+				bottom: 6px;
+				position: relative;
+			}
+
+			.navbar-toggler span {
+				display: block;
+				width: 25px;
+				height: 3px;
+				background: #fff;
+				margin: auto;
+				margin-bottom: 4px;
+				transition: all 400ms linear;
+				cursor: pointer;
+			}
+
+			.navbar .container {
+				padding-left: 15px;
+				padding-right: 15px;
+			}
+
+			.nav {
+				padding: 0px 0px;
+			}
+
+			.header_area+section,
+			.header_area+row,
+			.header_area+div {
+				margin-top: 117px;
+			}
+
+			.header_top .nav {
+				padding: 0px;
+			}
+
+			.header_area .navbar .nav .nav-item .nav-link {
+				line-height: 40px;
+				margin-right: 0px;
+				display: block;
+				border-bottom: 1px solid #ededed33;
+				border-radius: 0px;
+			}
+
+			.header_area .navbar .search {
+				margin-left: 0px;
+			}
+
+			.header_area .navbar-collapse {
+				max-height: 340px;
+				overflow-y: scroll;
+			}
+
+			.header_area .navbar .nav .nav-item.submenu ul .nav-item .nav-link {
+				padding: 0px 15px;
+			}
+
+			.header_area .navbar .nav .nav-item {
+				margin-right: 0px;
+			}
+
+			.header_area+section,
+			.header_area+row,
+			.header_area+div {
+				margin-top: 71px;
+			}
+
+			.header_area.navbar_fixed .main_menu .navbar .nav .nav-item .nav-link {
+				line-height: 40px;
+			}
+
+			.header_area.white_menu.navbar_fixed .main_menu .navbar .nav .nav-item .nav-link {
+				line-height: 40px;
+			}
+
+			.header_area.white_menu .navbar .nav .nav-item .nav-link {
+				color: #222;
+			}
+		}
+
+		.footer_area {
+			background: #ffd200;
+		}
+
+		.social_widget .f_title h4 {
+			font-size: 21px;
+			margin: 40px 0 20px;
+			color: #000;
+		}
+
+		.social_widget p {
+			font-size: 14px;
+			line-height: 24px;
+			font-family: "Roboto", sans-serif;
+			color: #777777;
+			margin-bottom: 10px;
+		}
+
+		.social_widget .list li {
+			margin-right: 40px;
+			display: inline-block;
+		}
+
+		.social_widget .list li a {
+			color: #c48e0b;
+			font-size: 36px;
+			-webkit-transition: all 0.4s ease 0s;
+			-moz-transition: all 0.4s ease 0s;
+			-o-transition: all 0.4s ease 0s;
+			transition: all 0.4s ease 0s;
+		}
+
+		.social_widget .list li:last-child {
+			margin-right: 0px;
+		}
+
+		.social_widget .list li:hover a {
+			color: #e45447;
+		}
+
+		.copyright {
+			margin-top: 40px;
+		}
+
+		.copyright p {
+			color: #000;
+		}
+
+		.copyright p a {
+			color: #e45447;
+		}
+	</style>
+</head>
+
+<body>
+	<header class="header_area">
+		<div class="main_menu">
+			<nav class="navbar navbar-expand-lg navbar-light">
+				<div class="container">
+					<a class="navbar-brand"><img src="img/logo.png" alt=""></a>
+					<button class="navbar-toggler" type="button" data-toggle="collapse"
+						data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+						aria-expanded="false" aria-label="Toggle navigation">
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+					<div class="collapse navbar-collapse offset" id="navbarSupportedContent">
+						<ul class="nav navbar-nav menu_nav justify-content-end">
+							<li class="nav-item active"><a class="nav-link" href="about-us.html">About</a></li>
+							<li class="nav-item"><a class="nav-link" href="project.html">Project</a></li>
+						</ul>
+					</div>
+				</div>
+			</nav>
+		</div>
+	</header>
+	<section class="banner_area">
+		<div class="banner_inner d-flex align-items-center">
+			<div class="container">
+				<div class="banner_content text-right">
+					<h1>About Us</h1>
+					<div class="page_link">
+						<a>Home</a>
+						<a href="about-us.html">About</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="about-area section_gap gray-bg">
+		<div class="container">
+			<div class="row align-items-center justify-content-between">
+				<div class="col-lg-5 about-left">
+					<img class="img-fluid" src="img/about-img.png" alt="">
+				</div>
+				<div class="col-lg-6 col-md-12 about-right">
+					<div class="main-title text-left">
+						<h1>about myself</h1>
+					</div>
+					<div class="mb-50">
+						<h4>
+							My name is Maria Shahid and I am a dedicated and ambitious Computer Science undergraduate with a strong passion for
+							technology, problem-solving, and innovation.
+						</h4>
+						<p>
+							Over the past year, I’ve contributed to dynamic projects at companies like <strong>Borcellio
+								Studio</strong>,
+							<strong>TechNova Solutions</strong>, and <strong>InsightX Analytics</strong>. I’ve designed
+							user-centered interfaces in Figma,
+							built responsive web applications with HTML, CSS, and JavaScript, and transformed raw data
+							into actionable insights using Python and Tableau.
+						</p>
+						<p>
+							I thrive in collaborative, agile environments and am passionate about creating digital
+							solutions that are not only functional and efficient
+							but also intuitive and visually engaging.
+						</p>
+					</div>
+					<a href="#" class="primary-btn">More Info</a>
+				</div>
+			</div>
+		</div>
+	</section>
+	<div class="section_gap testimonial_area">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-lg-7 text-left">
+					<div class="active_testimonial" data-slider-id="1">
+						<div class="single_testimonial">
+							<div class="testimonial_head">
+								<img src="img/quote.png" alt="">
+								<h4>Alex Chen</h4>
+								<div class="review">
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+								</div>
+							</div>
+							<div class="testimonial_content">
+								<p>The structured projects and targeted coursework here were the game-changer . 
+									They provided me with hands-on experience and
+									 deep insights into real-world applications,
+									preparing me for the tech industry.</p>
+						</div>
+
+						<div class="single_testimonial">
+							<div class="testimonial_head">
+								<img src="img/quote.png" alt="">
+								<h4>Maria Rodriguez</h4>
+								<div class="review">
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+								</div>
+							</div>
+							<div class="testimonial_content">
+								<p>This platform helped me grasp advanced cocepts like object oriented programming.</p>
+							</div>
+						</div>
+
+						<div class="single_testimonial">
+							<div class="testimonial_head">
+								<img src="img/quote.png" alt="">
+								<h4>Rose marry</h4>
+								<div class="review">
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+									<i class="fa fa-star"></i>
+								</div>
+							</div>
+							<div class="testimonial_content">
+								<p>This platform didnt just teach me how to code it fundamentally
+									changed my approach to problem-solving and innovation.
+									 The skills and mindset I developed here have been 
+									 invaluable in myncareer.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-4 offset-lg-1">
+					<div class="testimonial_logos">
+						<div class="top_logos">
+							<img src="img/brands/logo1.png" alt="">
+							<img src="img/brands/logo2.png" alt="">
+						</div>
+						<div class="mid_logo">
+							<img src="img/brands/logo3.png" alt="">
+						</div>
+						<div class="bottom_logos jus">
+							<img src="img/brands/logo4.png" alt="">
+							<img src="img/brands/logo5.png" alt="">
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<footer class="footer_area section_gap">
+		<div class="container">
+			<div class="row footer_inner">
+				<div class="col-lg-6 col-md-8 mb-4 mb-md-0 social_widget">
+					<h4 class="text-black mb-4">Contact Information</h4>
+					<ul class="list">
+						<li class="mb-2">
+							<a style="font-size: medium;">
+								<i class="fas fa-envelope me-2"></i>
+							</a>
+							mariashahid0922@gmail.com
+						</li>
+						<li class="mb-2">
+							<a style="font-size: medium;">
+								<i class="fas fa-phone me-2"></i>
+							</a>
+							+92 3000646506
+						</li>
+						<li class="mb-2">
+							<a style="font-size: medium;">
+								<i class="fas fa-map-marker-alt me-2"></i>
+							</a>
+							Valencia Town,<br>XYZ College,<br>Lahore, Pakistan
+						</li>
+					</ul>
+				</div>
+				<div class="col-lg-6 col-md-4 text-center text-md-end">
+					<aside class="f_widget social_widget">
+						<div class="f_title mb-2">
+							<h4>Follow Me</h4>
+						</div>
+						<ul class="list d-flex justify-content-center justify-content-md-end gap-3">
+							<li><a href="https://github.com/maria09222" target="_blank"><i
+										class="fab fa-github fa-lg"></i></a></li>
+							<li><a href="https://linkedin.com/in/stevejohnson" target="_blank"><i
+										class="fab fa-linkedin-in fa-lg"></i></a></li>
+							<li><a href="#"><i class="fab fa-twitter fa-lg"></i></a></li>
+							<li><a href="#"><i class="fab fa-instagram fa-lg"></i></a></li>
+						</ul>
+					</aside>
+				</div>
+			</div>
+			<div class="row mt-4 pt-3 border-top border-secondary">
+				<div class="col-12 text-center">
+					<div class="copyright text-muted">
+						<p class="mb-0">© 2025. All rights reserved.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+		crossorigin="Maria Shahid"></script>
+
+</body>
+
+</html>

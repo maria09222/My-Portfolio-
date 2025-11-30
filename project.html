@@ -1,0 +1,928 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<link rel="icon" href="img/favicon.png" type="image/png">
+	<title>Steve Portfolio</title>
+
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:700|Roboto:400,500,500i"> 
+	<style>
+		body {
+			line-height: 24px;
+			font-size: 14px;
+			font-family: "Roboto", sans-serif;
+			font-weight: 500;
+			color: #777777;
+		}
+
+		body.elements {
+			font-weight: 400;
+		}
+
+		html,
+		body {
+			height: 100%;
+		}
+
+		h1,
+		h2,
+		h3,
+		h4,
+		h5,
+		h6 {
+			font-family: "Poppins", sans-serif;
+			font-weight: 700;
+		}
+
+		.list {
+			list-style: none;
+			margin: 0px;
+			padding: 0px;
+		}
+
+		a {
+			text-decoration: none;
+			transition: all 0.3s ease-in-out;
+		}
+
+		a:hover,
+		a:focus {
+			text-decoration: none;
+			outline: none;
+		}
+
+		button:focus {
+			outline: none;
+			box-shadow: none;
+		}
+
+		.mt-20 {
+			margin-top: 20px;
+		}
+
+		.mt-25 {
+			margin-top: 25px;
+		}
+
+		.p0 {
+			padding-left: 0px;
+			padding-right: 0px;
+		}
+
+		.section_gap {
+			padding: 120px 0;
+		}
+
+		@media (max-width: 991px) {
+			.section_gap {
+				padding: 80px 0;
+			}
+		}
+
+		.section_gap_top {
+			padding-top: 120px;
+		}
+
+		@media (max-width: 991px) {
+			.section_gap_top {
+				padding-top: 80px;
+			}
+		}
+
+		.section_gap_bottom {
+			padding-bottom: 120px;
+		}
+
+		@media (max-width: 991px) {
+			.section_gap_bottom {
+				padding-bottom: 80px;
+			}
+		}
+
+		.gray-bg {
+			background: #f9f9ff;
+		}
+
+		.main-title {
+			text-align: center;
+			margin-bottom: 75px;
+		}
+
+		@media (max-width: 767px) {
+			.main-title {
+				margin-bottom: 40px;
+			}
+		}
+
+		.main-title h1 {
+			font-family: "Poppins", sans-serif;
+			font-size: 48px;
+			color: #222222;
+			font-weight: 700;
+			margin-bottom: 20px;
+			padding-bottom: 15px;
+			text-transform: capitalize;
+			position: relative;
+		}
+
+		@media (max-width: 767px) {
+			.main-title h1 {
+				font-size: 36px;
+				padding-bottom: 0px !important;
+			}
+		}
+
+		.main-title h1:before {
+			position: absolute;
+			left: 50%;
+			bottom: 0;
+			height: 2px;
+			width: 100px;
+			content: "";
+			background: #e45447;
+			margin-left: -50px;
+		}
+
+		@media (max-width: 767px) {
+			.main-title h1:before {
+				display: none;
+			}
+		}
+
+		.main-title h1:after {
+			position: absolute;
+			left: 50%;
+			bottom: -4px;
+			height: 10px;
+			width: 10px;
+			content: "";
+			background: #e45447;
+			margin-left: -5px;
+			border-radius: 50%;
+		}
+
+		@media (max-width: 767px) {
+			.main-title h1:after {
+				display: none;
+			}
+		}
+
+		.main-title p {
+			font-size: 15px;
+			font-family: "Roboto", sans-serif;
+			line-height: 26px;
+			color: #777777;
+			margin-bottom: 0px;
+			margin: auto;
+		}
+
+		.header_area {
+			position: absolute;
+			width: 100%;
+			top: 0;
+			left: 0;
+			z-index: 9999;
+			background: transparent;
+		}
+
+		.header_area .navbar-brand {
+			margin-right: 30px;
+		}
+
+		.header_area .menu_nav {
+			width: 100%;
+		}
+
+		.header_area .navbar {
+			background: transparent;
+			padding: 0px;
+			border: 0px;
+			border-radius: 0px;
+			width: 100%;
+		}
+
+		.header_area .navbar .nav .nav-item {
+			margin-right: 45px;
+		}
+
+		.header_area .navbar .nav .nav-item .nav-link {
+			font: 500 12px/100px "Roboto", sans-serif;
+			text-transform: capitalize;
+			color: #000;
+			padding: 0px;
+			display: inline-block;
+			font-size: 16px;
+		}
+
+		.header_area .navbar .nav .nav-item .nav-link:after {
+			display: none;
+		}
+
+		.header_area .navbar .nav .nav-item:hover .nav-link,
+		.header_area .navbar .nav .nav-item.active .nav-link {
+			color: #ffffff;
+		}
+
+		.header_area .navbar .nav .nav-item.submenu {
+			position: relative;
+		}
+
+		.header_area .navbar .nav .nav-item.submenu ul {
+			border: none;
+			padding: 0px;
+			border-radius: 0px;
+			box-shadow: none;
+			margin: 0px;
+			background: #000000;
+		}
+
+		@media (min-width: 992px) {
+			.header_area .navbar .nav .nav-item.submenu ul {
+				position: absolute;
+				top: 120%;
+				left: 0px;
+				min-width: 200px;
+				text-align: left;
+				opacity: 0;
+				transition: all 300ms ease-in;
+				visibility: hidden;
+				display: block;
+				border: none;
+				padding: 0px;
+				border-radius: 0px;
+				box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.4);
+			}
+		}
+
+		.header_area .navbar .nav .nav-item.submenu ul:before {
+			content: "";
+			width: 0;
+			height: 0;
+			border-style: solid;
+			border-width: 10px 10px 0 10px;
+			border-color: #eeeeee transparent transparent transparent;
+			position: absolute;
+			right: 24px;
+			top: 45px;
+			z-index: 3;
+			opacity: 0;
+			transition: all 400ms linear;
+		}
+
+		.header_area .navbar .nav .nav-item.submenu ul .nav-item {
+			display: block;
+			float: none;
+			margin-right: 0px;
+			border-bottom: 1px solid #ededed;
+			margin-left: 0px;
+			transition: all 0.4s linear;
+		}
+
+		.header_area .navbar .nav .nav-item.submenu ul .nav-item .nav-link {
+			line-height: 45px;
+			color: #222222;
+			padding: 0px 30px;
+			transition: all 150ms linear;
+			display: block;
+			margin-right: 0px;
+		}
+
+		.header_area .navbar .nav .nav-item.submenu ul .nav-item:last-child {
+			border-bottom: none;
+		}
+
+		.header_area .navbar .nav .nav-item.submenu ul .nav-item:hover .nav-link {
+			background: #e45447;
+			color: #fff;
+		}
+
+		@media (min-width: 992px) {
+			.header_area .navbar .nav .nav-item.submenu:hover ul {
+				visibility: visible;
+				opacity: 1;
+				top: 100%;
+			}
+		}
+
+		.header_area .navbar .nav .nav-item.submenu:hover ul .nav-item {
+			margin-top: 0px;
+		}
+
+		.header_area .navbar .nav .nav-item:last-child {
+			margin-right: 0px;
+		}
+
+		.header_area.navbar_fixed .main_menu {
+			position: fixed;
+			width: 100%;
+			top: -70px;
+			left: 0;
+			right: 0;
+			background: #000000;
+			transform: translateY(70px);
+			transition: transform 500ms ease, background 500ms ease;
+			-webkit-transition: transform 500ms ease, background 500ms ease;
+			box-shadow: 0px 3px 16px 0px rgba(0, 0, 0, 0.1);
+		}
+
+		.header_area.navbar_fixed .main_menu .navbar .nav .nav-item .nav-link {
+			line-height: 70px;
+		}
+
+		@media (min-width: 992px) {
+			.header_area.white_menu .navbar .navbar-brand img {
+				display: none;
+			}
+
+			.header_area.white_menu .navbar .navbar-brand img+img {
+				display: inline-block;
+			}
+		}
+
+		@media (max-width: 991px) {
+			.header_area.white_menu .navbar .navbar-brand img {
+				display: inline-block;
+			}
+
+			.header_area.white_menu .navbar .navbar-brand img+img {
+				display: none;
+			}
+		}
+
+		.header_area.white_menu .navbar .nav .nav-item .nav-link {
+			color: #fff;
+		}
+
+		.header_area.white_menu.navbar_fixed .main_menu .navbar .navbar-brand img {
+			display: inline-block;
+		}
+
+		.header_area.white_menu.navbar_fixed .main_menu .navbar .navbar-brand img+img {
+			display: none;
+		}
+
+		.header_area.white_menu.navbar_fixed .main_menu .navbar .nav .nav-item .nav-link {
+			line-height: 70px;
+			color: #222222;
+		}
+
+		.banner_area {
+			position: relative;
+			z-index: 1;
+			min-height: 400px;
+		}
+
+		.banner_area .banner_inner {
+			position: relative;
+			overflow: hidden;
+			width: 100%;
+			min-height: 400px;
+			background-image: url(../img/common-banner.jpg);
+			background-size: cover;
+			z-index: 1;
+		}
+
+		.banner_area .banner_inner .banner_content h1 {
+			color: #000;
+			font-size: 60px;
+			margin-bottom: 20px;
+			text-transform: capitalize;
+			font-weight: 700;
+		}
+
+		.banner_area .banner_inner .banner_content .page_link {
+			display: inline-block;
+			border: 2px solid #000;
+			border-radius: 50px;
+			padding: 0px 20px;
+			line-height: 46px;
+		}
+
+		.banner_area .banner_inner .banner_content .page_link a {
+			font-size: 14px;
+			color: #000;
+			font-family: "Roboto", sans-serif;
+			margin-right: 14px;
+			position: relative;
+		}
+
+		.banner_area .banner_inner .banner_content .page_link a:before {
+			position: absolute;
+			content: "";
+			height: 200%;
+			width: 1px;
+			right: -10px;
+			top: 54%;
+			background: #000;
+			-webkit-transform: translateY(-50%);
+			-moz-transform: translateY(-50%);
+			-ms-transform: translateY(-50%);
+			-o-transform: translateY(-50%);
+			transform: translateY(-50%);
+		}
+
+		.banner_area .banner_inner .banner_content .page_link a:last-child {
+			margin-right: 0px;
+		}
+
+		.banner_area .banner_inner .banner_content .page_link a:last-child:before {
+			display: none;
+		}
+
+
+		b,
+		sup,
+		sub,
+		u,
+		del {
+			color: #f8b600;
+		}
+
+		h1 {
+			font-size: 36px;
+		}
+
+		h2 {
+			font-size: 30px;
+		}
+
+		h3 {
+			font-size: 24px;
+		}
+
+		h4 {
+			font-size: 18px;
+		}
+
+		h5 {
+			font-size: 16px;
+		}
+
+		h6 {
+			font-size: 14px;
+		}
+
+		.typography h1,
+		.typography h2,
+		.typography h3,
+		.typography h4,
+		.typography h5,
+		.typography h6 {
+			color: #777777;
+		}
+
+		@media (max-width: 991px) {
+			.navbar-toggler {
+				border: none;
+				border-radius: 0px;
+				padding: 0px;
+				cursor: pointer;
+				margin-top: 27px;
+				margin-bottom: 23px;
+			}
+
+			.header_area .navbar {
+				background: #e45447;
+			}
+
+			.navbar-toggler[aria-expanded="false"] span:nth-child(2) {
+				opacity: 1;
+			}
+
+			.navbar-toggler[aria-expanded="true"] span:nth-child(2) {
+				opacity: 0;
+			}
+
+			.navbar-toggler[aria-expanded="true"] span:first-child {
+				transform: rotate(-45deg);
+				position: relative;
+				top: 7.5px;
+			}
+
+			.navbar-toggler[aria-expanded="true"] span:last-child {
+				transform: rotate(45deg);
+				bottom: 6px;
+				position: relative;
+			}
+
+			.navbar-toggler span {
+				display: block;
+				width: 25px;
+				height: 3px;
+				background: #fff;
+				margin: auto;
+				margin-bottom: 4px;
+				transition: all 400ms linear;
+				cursor: pointer;
+			}
+
+			.navbar .container {
+				padding-left: 15px;
+				padding-right: 15px;
+			}
+
+			.nav {
+				padding: 0px 0px;
+			}
+
+			.header_area+section,
+			.header_area+row,
+			.header_area+div {
+				margin-top: 117px;
+			}
+
+			.header_top .nav {
+				padding: 0px;
+			}
+
+			.header_area .navbar .nav .nav-item .nav-link {
+				line-height: 40px;
+				margin-right: 0px;
+				display: block;
+				border-bottom: 1px solid #ededed33;
+				border-radius: 0px;
+			}
+
+			.header_area .navbar .search {
+				margin-left: 0px;
+			}
+
+			.header_area .navbar-collapse {
+				max-height: 340px;
+				overflow-y: scroll;
+			}
+
+			.header_area .navbar .nav .nav-item.submenu ul .nav-item .nav-link {
+				padding: 0px 15px;
+			}
+
+			.header_area .navbar .nav .nav-item {
+				margin-right: 0px;
+			}
+
+			.header_area+section,
+			.header_area+row,
+			.header_area+div {
+				margin-top: 71px;
+			}
+
+			.header_area.navbar_fixed .main_menu .navbar .nav .nav-item .nav-link {
+				line-height: 40px;
+			}
+
+			.header_area.white_menu.navbar_fixed .main_menu .navbar .nav .nav-item .nav-link {
+				line-height: 40px;
+			}
+
+			.header_area.white_menu .navbar .nav .nav-item .nav-link {
+				color: #222;
+			}
+		}
+
+		.footer_area {
+			background: #ffd200;
+		}
+
+		.social_widget .f_title h4 {
+			font-size: 21px;
+			margin: 40px 0 20px;
+			color: #000;
+		}
+
+		.social_widget p {
+			font-size: 14px;
+			line-height: 24px;
+			font-family: "Roboto", sans-serif;
+			color: #777777;
+			margin-bottom: 10px;
+		}
+
+		.social_widget .list li {
+			margin-right: 40px;
+			display: inline-block;
+		}
+
+		.social_widget .list li a {
+			color: #c48e0b;
+			font-size: 36px;
+			-webkit-transition: all 0.4s ease 0s;
+			-moz-transition: all 0.4s ease 0s;
+			-o-transition: all 0.4s ease 0s;
+			transition: all 0.4s ease 0s;
+		}
+
+		.social_widget .list li:last-child {
+			margin-right: 0px;
+		}
+
+		.social_widget .list li:hover a {
+			color: #e45447;
+		}
+
+		.copyright {
+			margin-top: 40px;
+		}
+
+		.copyright p {
+			color: #000;
+		}
+
+		.copyright p a {
+			color: #e45447;
+		}
+	</style>
+</head>
+<body>
+	<header class="header_area">
+		<div class="main_menu">
+			<nav class="navbar navbar-expand-lg navbar-light">
+				<div class="container">
+					<a class="navbar-brand"><img src="img/logo.png" alt=""></a>
+					<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+					 aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+					<div class="collapse navbar-collapse offset" id="navbarSupportedContent">
+						<ul class="nav navbar-nav menu_nav justify-content-end">
+							<li class="nav-item"><a class="nav-link" href="about-us.html">About</a></li>
+							<li class="nav-item active"><a class="nav-link" href="project.html">Project</a></li>
+						</ul>
+					</div>
+				</div>
+			</nav>
+		</div>
+	</header>
+	<section class="banner_area">
+		<div class="banner_inner d-flex align-items-center">
+			<div class="container">
+				<div class="banner_content text-right">
+					<h1>My Project</h1>
+					<div class="page_link">
+						<a>Home</a>
+						<a href="project.html">Project</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="section_gap" id="experience">
+		<div class="container">
+			<div class="text-center mb-5">
+			<h2 class="font-weight-bold text-dark">Work Experience</h2>
+			<p class="text-muted">Hands-on roles in design, development, and data analytics</p>
+			</div>
+			<div class="row">
+			<!-- Experience 1 -->
+			<div class="col-md-6 mb-4">
+				<div class="p-4 border-left border-primary shadow-sm h-100 bg-white rounded">
+				<div class="d-flex align-items-start mb-2">
+					<div class="mx-3 mt-1" style="color: #3498db;">
+					<i class="fas fa-paint-brush fa-lg"></i>
+					</div>
+					<div>
+					<h5 class="font-weight-bold mb-1">UI/UX Design Intern</h5>
+					<p class="text-muted mb-2"><strong>Borcellio Studio</strong> • Lahore, Pakistan<br>June 2023 – August 2023</p>
+					</div>
+				</div>
+				<ul class="mb-0 pl-3">
+					<li>Designed wireframes and prototypes using Figma and Adobe XD</li>
+					<li>Conducted user testing and implemented feedback to improve usability</li>
+					<li>Collaborated with developers to ensure design consistency across platforms</li>
+					<li>Participated in brainstorming sessions for new app features</li>
+				</ul>
+				</div>
+			</div>
+
+			<!-- Experience 2 -->
+			<div class="col-md-6 mb-4">
+				<div class="p-4 border-left border-success shadow-sm h-100 bg-white rounded">
+				<div class="d-flex align-items-start mb-2">
+					<div class="mx-3 mt-1" style="color: #2ecc71;">
+					<i class="fas fa-code fa-lg"></i>
+					</div>
+					<div>
+					<h5 class="font-weight-bold mb-1">Web Development Intern</h5>
+					<p class="text-muted mb-2"><strong>TechNova Solutions</strong> • Lahore, Pakistan<br>June 2024 – August 2024</p>
+					</div>
+				</div>
+				<ul class="mb-0 pl-3">
+					<li>Assisted in developing and debugging web applications using HTML, CSS, and JavaScript</li>
+					<li>Collaborated with senior developers to implement new features and optimize performance</li>
+					<li>Participated in daily stand-ups and contributed to sprint planning using Agile methodology</li>
+				</ul>
+				</div>
+			</div>
+
+			<!-- Experience 3 -->
+			<div class="col-md-6 mb-4 mx-md-auto" style="max-width: 500px;">
+				<div class="p-4 border-left border-info shadow-sm h-100 bg-white rounded">
+				<div class="d-flex align-items-start mb-2">
+					<div class="mx-3 mt-1" style="color: #3498db;">
+					<i class="fas fa-chart-line fa-lg"></i>
+					</div>
+					<div>
+					<h5 class="font-weight-bold mb-1">Data Analytics Intern</h5>
+					<p class="text-muted mb-2"><strong>InsightX Analytics</strong> • Lahore, Pakistan<br>July 2024 – September 2024</p>
+					</div>
+				</div>
+				<ul class="mb-0 pl-3">
+					<li>Collected and cleaned large datasets using Python and Excel</li>
+					<li>Created visual dashboards with Tableau to present trends and KPIs</li>
+					<li>Assisted in building predictive models to support business decisions</li>
+					<li>Documented findings and presented weekly reports to senior analysts</li>
+				</ul>
+				</div>
+			</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Skills -->
+	<section class="section_gap bg-light" id="skills">
+		<div class="container">
+			<div class="text-center mb-5">
+			<h2 class="font-weight-bold text-dark">Technical Skills</h2>
+			<p class="text-muted">Tools and technologies I use across design, development & data</p>
+			</div>
+			<div class="row justify-content-center g-4">
+			
+			<!-- UI/UX Design -->
+			<div class="col-lg-3 col-md-6">
+				<div class="bg-white p-4 rounded shadow-sm h-100">
+				<div class="text-center mb-3">
+					<i class="fas fa-paint-brush fa-2x text-primary mb-2"></i>
+					<h5 class="font-weight-bold">UI/UX Design</h5>
+				</div>
+				<ul class="list-unstyled text-muted small">
+					<li class="mb-1">• Figma</li>
+					<li class="mb-1">• Adobe XD</li>
+					<li class="mb-1">• Wireframing & Prototyping</li>
+					<li>• User Testing & Feedback</li>
+				</ul>
+				</div>
+			</div>
+
+			<!-- Web Development -->
+			<div class="col-lg-3 col-md-6">
+				<div class="bg-white p-4 rounded shadow-sm h-100">
+				<div class="text-center mb-3">
+					<i class="fas fa-code fa-2x text-success mb-2"></i>
+					<h5 class="font-weight-bold">Web Development</h5>
+				</div>
+				<ul class="list-unstyled text-muted small">
+					<li class="mb-1">• HTML5 & CSS3</li>
+					<li class="mb-1">• JavaScript (ES6+)</li>
+					<li class="mb-1">• Responsive Design</li>
+					<li>• Agile & Sprint Planning</li>
+				</ul>
+				</div>
+			</div>
+
+			<!-- Data & Analytics -->
+			<div class="col-lg-3 col-md-6">
+				<div class="bg-white p-4 rounded shadow-sm h-100">
+				<div class="text-center mb-3">
+					<i class="fas fa-chart-line fa-2x text-info mb-2"></i>
+					<h5 class="font-weight-bold">Data Analytics</h5>
+				</div>
+				<ul class="list-unstyled text-muted small">
+					<li class="mb-1">• Python (Pandas, NumPy)</li>
+					<li class="mb-1">• Excel (Data Cleaning)</li>
+					<li class="mb-1">• Tableau (Dashboards)</li>
+					<li>• Predictive Modeling</li>
+				</ul>
+				</div>
+			</div>
+
+			<!-- Other Tools -->
+			<div class="col-lg-3 col-md-6">
+				<div class="bg-white p-4 rounded shadow-sm h-100">
+				<div class="text-center mb-3">
+					<i class="fas fa-tools fa-2x text-warning mb-2"></i>
+					<h5 class="font-weight-bold">Other Tools</h5>
+				</div>
+				<ul class="list-unstyled text-muted small">
+					<li class="mb-1">• Git & GitHub</li>
+					<li class="mb-1">• Agile / Scrum</li>
+					<li class="mb-1">• Canva (Design)</li>
+					<li>• SQL (Basic)</li>
+				</ul>
+				</div>
+			</div>
+
+			</div>
+		</div>
+	</section>
+	<section class="section_gap" id="projects">
+		<div class="container">
+			<div class="text-center mb-5">
+			<h2 class="font-weight-bold text-dark">Featured Projects</h2>
+			<p class="text-muted">Personal and academic work</p>
+			</div>
+			<div class="row g-4">
+			<div class="col-lg-4 col-md-6">
+				<div class="card border-0 shadow-sm h-100">
+				<div style="height: 200px; overflow: hidden;">
+					<img src="https://img.freepik.com/premium-photo/librarys-selfcheckout-station-with-automated-book-return-borrowing-features_1314467-100426.jpg?w=360" 
+						alt="ATM & Library System" class="w-100 h-100" style="object-fit: cover;">
+				</div>
+				<div class="card-body d-flex flex-column">
+					<h5 class="card-title font-weight-bold">ATM & Library System (C++)</h5>
+					<p class="card-text text-muted flex-grow-1">
+					Console-based application simulating banking and book management with file handling.
+					</p>
+				</div>
+				</div>
+			</div>
+			<div class="col-lg-4 col-md-6">
+				<div class="card border-0 shadow-sm h-100">
+				<div style="height: 200px; overflow: hidden;">
+					<img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=200&q=80" 
+						alt="Scratch Game" class="w-100 h-100" style="object-fit: cover;">
+				</div>
+				<div class="card-body d-flex flex-column">
+					<h5 class="card-title font-weight-bold">Interactive Scratch Games</h5>
+					<p class="card-text text-muted flex-grow-1">
+					Designed 3 educational mini-games for kids using MIT Scratch (loops, conditionals, events).
+					</p>
+				</div>
+				</div>
+			</div>
+			<div class="col-lg-4 col-md-6">
+				<div class="card border-0 shadow-sm h-100">
+				<div style="height: 200px; overflow: hidden;">
+					<img src="https://img.freepik.com/premium-photo/person-is-working-computer-with-computer-computer-screen_1004054-9462.jpg?w=1480" 
+						alt="Canva Posters" class="w-100 h-100" style="object-fit: cover;">
+				</div>
+				<div class="card-body d-flex flex-column">
+					<h5 class="card-title font-weight-bold">Event Posters (Canva)</h5>
+					<p class="card-text text-muted flex-grow-1">
+					Designed promotional posters for college tech fests using Canva and Adobe Color principles.
+					</p>
+				</div>
+				</div>
+			</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="footer_area section_gap">
+	<div class="container">
+		<div class="row footer_inner">
+		<div class="col-lg-6 col-md-8 mb-4 mb-md-0 social_widget">
+			<h4 class="text-black mb-4">Contact Information</h4>
+			<ul class="list">
+			<li class="mb-2">
+				<a style="font-size: medium;">
+					<i class="fas fa-envelope me-2"></i>
+				</a>
+				mariashahid0922@gmail.com
+			</li>
+			<li class="mb-2">
+				<a  style="font-size: medium;">
+					<i class="fas fa-phone me-2"></i>
+				</a>
+				+92 300646506
+			</li>
+			<li class="mb-2">
+				<a  style="font-size: medium;">
+					<i class="fas fa-map-marker-alt me-2"></i>
+				</a>
+				Valencia Town,<br>Lahore, Pakistan
+			</li>
+			</ul>
+		</div>
+		<div class="col-lg-6 col-md-4 text-center text-md-end">
+			<aside class="f_widget social_widget">
+			<div class="f_title mb-2">
+				<h4>Follow Me</h4>
+			</div>
+			<ul class="list d-flex justify-content-center justify-content-md-end gap-3">
+				<li><a href="https://github.com/maria09222" target="_blank" ><i class="fab fa-github fa-lg"></i></a></li>
+				<li><a href="https://linkedin.com/in/stevejohnson" target="_blank" ><i class="fab fa-linkedin-in fa-lg"></i></a></li>
+				<li><a href="#" ><i class="fab fa-twitter fa-lg"></i></a></li>
+				<li><a href="#" ><i class="fab fa-instagram fa-lg"></i></a></li>
+			</ul>
+			</aside>
+		</div>
+		</div>
+		<div class="row mt-4 pt-3 border-top border-secondary">
+		<div class="col-12 text-center">
+			<div class="copyright text-muted">
+			<p class="mb-0">© 2025. All rights reserved.</p>
+			</div>
+		</div>
+		</div>
+	</div>
+	</footer>
+
+	<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+</body>
+</html>
